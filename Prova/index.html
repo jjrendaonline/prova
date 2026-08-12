@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechPulse Eventos - Workshop de Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVEGAÇÃO / TOPO DA PÁGINA -->
+  <header class="header">
+    <div class="logo">Tech<span>Pulse</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#palestrantes">Palestrantes</a></li>
+        <li><a href="#programacao">Programação</a></li>
+        <li><a href="#inscricao">Inscrição</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <main>
+    <!-- SEÇÃO HERO (DESTAQUE PRINCIPAL) -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Workshop de Imersão em Tech 2026</h1>
+        <p class="event-info">📅 25 de Outubro de 2026 |📍 São Paulo - SP</p>
+        <p class="hero-description">Aprenda as tecnologias mais requisitadas do mercado com profissionais atuantes.</p>
+        <a href="#inscricao" class="btn-primary">Garantir Minha Vaga</a>
+      </div>
+      <!-- Contador Regressivo (Alimentado via JavaScript) -->
+      <div class="countdown-container">
+        <h3>O evento começa em:</h3>
+        <div id="countdown">
+          <div><span id="days">00</span><p>Dias</p></div>
+          <div><span id="hours">00</span><p>Horas</p></div>
+          <div><span id="minutes">00</span><p>Minutos</p></div>
+          <div><span id="seconds">00</span><p>Segundos</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE O EVENTO -->
+    <section id="sobre" class="section">
+      <h2>Sobre o Workshop</h2>
+      <p>O <strong>TechPulse Imersão</strong> é um evento presencial projetado para estudantes de TI, desenvolvedores iniciantes e entusiastas que desejam dar o próximo passo na carreira. Serão 8 horas de palestras práticas, networking de alto nível e mentorias exclusivas.</p>
+    </section>
+
+    <!-- SEÇÃO PALESTRANTES (CARDS COM CSS GRID) -->
+    <section id="palestrantes" class="section">
+      <h2>Palestrantes Convidados</h2>
+      <div class="speakers-grid">
+        <!-- Card Palestrante 1 -->
+        <article class="speaker-card">
+          <img src="processo-interno.png" alt="Foto do Palestrante Ana Silva">
+          <h3>Ana Silva</h3>
+          <p class="role">Senior Software Engineer</p>
+          <p class="bio">Especialista em arquitetura de microsserviços e desenvolvimento backend.</p>
+        </article>
+        <!-- Card Palestrante 2 -->
+        <article class="speaker-card">
+          <img src="tech-support.png" alt="Foto do Palestrante Carlos Eduardo">
+          <h3>Carlos Eduardo</h3>
+          <p class="role">Tech Lead / Frontend Specialist</p>
+          <p class="bio">Apaixonado por UI/UX e performance em aplicações web modernas.</p>
+        </article>
+        <!-- Card Palestrante 3 -->
+        <article class="speaker-card">
+          <img src="ai.png" alt="Foto da Palestrante Mariana Costa">
+          <h3>Mariana Costa</h3>
+          <p class="role">AI Researcher & Specialist</p>
+          <p class="bio">Atua no desenvolvimento de modelos de inteligência artificial aplicados.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO PROGRAMAÇÃO (LISTA ORDENADA/NÃO ORDENADA) -->
+    <section id="programacao" class="section">
+      <h2>Programação do Dia</h2>
+      <ul class="cronograma">
+        <li><strong>08:30</strong> - Credenciamento e Welcome Coffee</li>
+        <li><strong>09:30</strong> - Abertura: O Futuro do Desenvolvimento Web</li>
+        <li><strong>11:00</strong> - Painel: Como Construir Carreiras Sólidas em TI</li>
+        <li><strong>12:30</strong> - Almoço & Networking</li>
+        <li><strong>14:00</strong> - Workshop Prático de Código e Performance</li>
+        <li><strong>17:00</strong> - Encerramento e Sorteio de Brindes</li>
+      </ul>
+    </section>
+
+    <!-- SEÇÃO DE INSCRIÇÃO (FORMULÁRIO DE CONVERSÃO) -->
+    <section id="inscricao" class="section section-form">
+      <h2>Inscrição Gratuita</h2>
+      <p>Preencha os dados abaixo para reservar seu lugar. Vagas limitadas!</p>
+      
+      <!-- Container para mensagens de validação (sucesso/erro) -->
+      <div id="form-message" class="hidden"></div>
+      
+      <form id="registration-form" novalidate>
+        <div class="form-group">
+          <label for="name">Nome Completo:</label>
+          <input type="text" id="name" name="name" placeholder="Digite seu nome completo" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail Profissional:</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="experience">Nível de Experiência:</label>
+          <select id="experience" name="experience" required>
+            <option value="">Selecione seu nível...</option>
+            <option value="estudante">Estudante / Iniciante</option>
+            <option value="junior">Desenvolvedor Júnior</option>
+            <option value="pleno">Desenvolvedor Pleno</option>
+            <option value="entusiasta">Entusiasta de Tecnologia</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-submit">Confirmar Inscrição</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <p>&copy; 2026 TechPulse Eventos. Todos os direitos reservados.</p>
+    <div class="social-links">
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+
+  <!-- Vinculação do arquivo JavaScript -->
+  <script src="javascript.js"></script>
+</body>
+</html>
